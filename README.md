@@ -14,13 +14,15 @@
 ## 🧩 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,react,ts&theme=dark" alt="Flutter, Dart, React Native, TypeScript" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,react,ts,js,nodejs,nestjs,express,tailwind&perline=9&theme=dark" alt="Flutter, Dart, React, TypeScript, JavaScript, Node.js, NestJS, Express, Tailwind CSS" /><br />
+  <img src="https://skillicons.dev/icons?i=vite,threejs,mongodb,postgres,prisma,redis,docker,aws,kafka&perline=9&theme=dark" alt="Vite, Three.js, MongoDB, PostgreSQL, Prisma, Redis, Docker, AWS, Kafka" />
 </p>
 
 <p align="center">
-  <strong>Flutter:</strong> Riverpod · GoRouter · Dio<br />
-  <strong>React Native:</strong> Expo · Expo Router<br />
-  <strong>Integration:</strong> REST APIs · Socket.IO
+  <strong>Mobile:</strong> Flutter (Riverpod · GoRouter · Dio) · React Native (Expo · Expo Router)<br />
+  <strong>Web:</strong> React · Tailwind CSS · Vite · Three.js<br />
+  <strong>Backend:</strong> Node.js · NestJS · Express · REST APIs · Socket.IO<br />
+  <strong>Data & Infrastructure:</strong> MongoDB · PostgreSQL (Prisma · TypeORM) · Redis/BullMQ · Kafka · AWS S3 · Docker
 </p>
 
 ---
