@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Nguyen Nhu Lam Dung 👋
 
-<!--
-**dungnguyen2715/dungnguyen2715** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a third-year Software Engineering student at FPT University HCMC, seeking a Mobile Developer Internship. I have hands-on experience building cross-platform mobile apps with React Native and Flutter.
 
-Here are some ideas to get you started:
+### 👨‍💻 Mobile Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Flutter:** Dart, Riverpod, GoRouter, Dio
+- **React Native:** TypeScript, Expo, Expo Router
+- **API integration:** REST APIs, Socket.IO
+
+### 🚀 Featured Projects
+
+- **[HorseRacing Mobile](https://github.com/WDP-HorseRacing/horse-racing-mobile)** — Contributed to horse health and training screens, groom workflows, and live weight updates from API measurements.
+- **[LENS Customer App](https://github.com/LensExe/lens-mobile)** — Worked on discovery filters, payment flows, and UI improvements.
+- **[LENS Creator App](https://github.com/LensExe/lens-creator-mobile)** — Contributed to login and achievements screens, scrolling behavior, and UI refinements.
+- **[eVReact](https://github.com/adrewng/eVReact)** — A team project created by a teammate; I also contributed to the codebase.
+
+### 🎯 What I'm looking for
+
+A Mobile Developer Internship where I can build useful cross-platform apps, learn from a team, and grow as an engineer.
