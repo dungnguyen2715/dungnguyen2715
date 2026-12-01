@@ -15,14 +15,14 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,react,ts,js,nodejs,nestjs,express,tailwind&perline=9&theme=dark" alt="Flutter, Dart, React, TypeScript, JavaScript, Node.js, NestJS, Express, Tailwind CSS" /><br />
-  <img src="https://skillicons.dev/icons?i=vite,threejs,mongodb,postgres,prisma,redis,docker,aws,kafka&perline=9&theme=dark" alt="Vite, Three.js, MongoDB, PostgreSQL, Prisma, Redis, Docker, AWS, Kafka" />
+  <img src="https://skillicons.dev/icons?i=vite,threejs,mongodb,postgres,prisma,docker&perline=6&theme=dark" alt="Vite, Three.js, MongoDB, PostgreSQL, Prisma, Docker" />
 </p>
 
 <p align="center">
   <strong>Mobile:</strong> Flutter (Riverpod · GoRouter · Dio) · React Native (Expo · Expo Router)<br />
   <strong>Web:</strong> React · Tailwind CSS · Vite · Three.js<br />
   <strong>Backend:</strong> Node.js · NestJS · Express · REST APIs · Socket.IO<br />
-  <strong>Data & Infrastructure:</strong> MongoDB · PostgreSQL (Prisma · TypeORM) · Redis/BullMQ · Kafka · AWS S3 · Docker
+  <strong>Data & Infrastructure:</strong> MongoDB · PostgreSQL (Prisma · TypeORM) · Docker
 </p>
 
 ---
@@ -50,18 +50,3 @@
 - [Web Applications for Everybody](https://www.coursera.org/account/accomplishments/specialization/OC8MTV81TD8M)
 - [Software Development Lifecycle](https://www.coursera.org/account/accomplishments/specialization/KRFML77HKPX3)
 - [Web Design for Everybody: Basics of Web Development & Coding](https://www.coursera.org/account/accomplishments/specialization/BMOTP7KXLIR9)
-- [Core Java for Beginners](https://www.coursera.org/account/accomplishments/specialization/613FZCDDFC1Z)
-
-### Courses
-
-- [Introduction to Research for Essay Writing](https://coursera.org/share/93f984795cd852002140e5c93aeee783)
-- [Being a Researcher in Information Science and Technology](https://coursera.org/share/1b11bfcb28316b41ac5d0b0e88e777df)
-- [AI For Everyone](https://www.coursera.org/account/accomplishments/verify/NJQS8A5669JF)
-
-</details>
-
----
-
-## 🎯 Current Goal
-
-Seeking a Mobile Developer Internship where I can contribute to cross-platform apps and grow with a product team.
